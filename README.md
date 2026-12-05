@@ -1,118 +1,130 @@
 
 # Talita Oliveira Santos
 
-**Software Engineer | Technology, Business & Social Impact**
+**Software Engineer | Full Stack Development | Technology, Business & Social Impact**
 
 Olá! Que bom ter você por aqui.
 
-Sou profissional de engenharia de software com mais de quatro anos de experiência no desenvolvimento e evolução de aplicações web, mobile e backend, com atuação em produtos financeiros de larga escala e soluções de impacto social.
+Tenho mais de quatro anos de experiência no desenvolvimento e evolução de aplicações web, mobile e backend, atuando em produtos financeiros de larga escala e projetos de tecnologia premiados nacionalmente.
 
-Minha trajetória conecta tecnologia, dados e visão de negócio, com foco na construção de soluções que resolvam problemas reais e gerem valor para pessoas e organizações.
+Sou formada em Ciências Contábeis pela Universidade Presbiteriana Mackenzie e atualmente curso MBA em Engenharia de Software pela Universidade Tecnológica Federal do Paraná (UTFPR).
 
-- [Sobre mim](#sobre-mim)
-- [Experiência e contribuições](#experiência-e-contribuições)
-- [Tecnologias](#tecnologias)
-- [Formação](#formação)
-- [Áreas de interesse](#áreas-de-interesse)
-- [Contato](#contato)
+Minha trajetória profissional combina engenharia de software, pensamento analítico e visão de negócio, permitindo compreender problemas para além da implementação técnica.
 
-## Sobre mim
+Tenho como diferenciais a comunicação, a construção de relações colaborativas, a atuação em equipes multidisciplinares e a capacidade de traduzir conceitos técnicos complexos em informações claras e acessíveis para diferentes públicos.
 
-Minha trajetória profissional começou nas áreas de finanças, análise de processos e gestão de projetos, com formação em Ciências Contábeis pela Universidade Presbiteriana Mackenzie.
-
-Em 2019, migrei para tecnologia, trazendo comigo uma visão analítica e estratégica que hoje complementa minha atuação em engenharia de software.
-
-Ao longo da minha carreira, participei da construção e evolução de produtos digitais, modernização de arquiteturas, integração de sistemas, análise de viabilidade técnica e financeira, automação de entregas e melhoria de processos.
-
-Atualmente, atuo na WURA, desenvolvendo soluções tecnológicas para empresas e organizações de impacto social, e curso MBA em Engenharia de Software pela Universidade Tecnológica Federal do Paraná (UTFPR).
-
-Amo tecnologia, mas amo ainda mais as transformações que ela pode trazer na vida das pessoas.
+Atualmente, atuo na WURA, desenvolvendo soluções tecnológicas para empresas e organizações de impacto social.
 
 ## Experiência e contribuições
 
+### PenhaS | Engenharia de software e impacto social
+
+Aplicativo do Instituto AzMina voltado ao apoio de mulheres em situação de violência, com **mais de 17 mil usuárias e presença em mais de 2 mil cidades brasileiras**.
+
+**Principais contribuições:**
+
+- Migração do backend para Python/Django, contribuindo para a modernização e manutenibilidade do sistema.
+- Desenvolvimento de funcionalidades, correção de bugs e melhorias de usabilidade em aplicações em produção.
+- Desenvolvimento e evolução do painel administrativo.
+- Análise de viabilidade técnica e financeira para migração de notificações de SMS para WhatsApp/Twilio, subsidiando a tomada de decisão do cliente.
+- Elaboração de documentação técnica e manuais operacionais, contribuindo para a autonomia das equipes.
+- Organização de backlog e alinhamento com stakeholders técnicos e não técnicos.
+
+**Reconhecimento:**
+
+- **Prêmio Antes que Aconteça (2026)** — vencedor na categoria Inovação para Proteger, iniciativa do Ministério da Justiça e Segurança Pública (MJSP) e da Universidade de Brasília (UnB).
+
+**Stack:** Python, Django, Flutter, Dart, PostgreSQL, Firebase, AWS e Docker.
+
+[GitHub](https://github.com/institutoazmina/penhas-app) | [Premiação](https://www.gov.br/mj/pt-br/assuntos/noticias/premio-antes-que-aconteca-reconhece-16-iniciativas-de-prevencao-a-violencia-contra-a-mulher)
+
+### Elas no Congresso & QuitérIA | Tecnologia cívica e inovação
+
+Plataforma do Instituto AzMina que combina tecnologia, inteligência artificial e jornalismo para monitorar a atividade legislativa relacionada aos direitos de mulheres, meninas e pessoas LGBTQIAPN+.
+
+**Principais contribuições:**
+
+- Migração do frontend de PHP para Astro, com a geração de aproximadamente **3.100 páginas estáticas**.
+- Otimização de performance, imagens, JavaScript e CSS.
+- Implementação de pipelines de CI/CD com GitHub Actions.
+- Desenvolvimento de interfaces interativas para visualização de informações legislativas.
+- Colaboração com equipes multidisciplinares na evolução da plataforma e das interfaces da QuitérIA.
+
+**Reconhecimentos em 2026:**
+
+- **World Summit Awards (WSA Brasil)** — Engajamento do Governo e do Cidadão, com classificação para a etapa internacional.
+- **Troféu Rastilho de Jornalismo Mosca.**
+- **Prêmio Cláudio Weber Abramo de Jornalismo de Dados** — Inovação, conforme divulgado pelo Instituto AzMina.
+
+**Stack:** Astro, JavaScript, TypeScript, LESS, PetiteVue, APIs REST e GitHub Actions.
+
+[Plataforma](https://www.elasnocongresso.com.br/) | [GitHub](https://github.com/institutoazmina/elas-no-congresso) | [Equipe e reconhecimentos](https://www.elasnocongresso.com.br/sobre)
+
 ### Ame Digital | Tecnologia e serviços financeiros
 
-Atuei no desenvolvimento e evolução de aplicações para produtos financeiros de larga escala, utilizados por milhões de pessoas.
+Desenvolvimento e evolução de produtos financeiros de larga escala, utilizados por **milhões de pessoas**.
 
-Minhas principais contribuições incluem:
+**Principais contribuições:**
 
-- Desenvolvimento e manutenção de aplicações para produtos de Empréstimo FGTS, Crédito Consignado e Empréstimos Pessoais.
-- Implementação de jornadas financeiras, desde a simulação e contratação até o gerenciamento de parcelas.
-- Integração de parceiros estratégicos e meios de pagamento, como Pix e boleto.
-- Melhorias de performance, estabilidade e experiência do usuário.
-- Refatoração de componentes legados e colaboração com equipes multidisciplinares.
+- Desenvolvimento de aplicações para Empréstimo FGTS, Crédito Consignado e Empréstimos Pessoais.
+- Implementação de jornadas financeiras completas, da simulação e contratação ao gerenciamento de parcelas.
+- Integração com parceiros estratégicos, APIs REST e meios de pagamento, como Pix e boleto.
+- Refatoração de componentes legados e melhorias de performance, estabilidade e experiência do usuário.
+- Colaboração com equipes de Produto, UX/UI e Engenharia.
 
-**Tecnologias:** React, JavaScript, TypeScript e APIs REST.
+**Stack:** React, TypeScript, JavaScript, HTML, CSS, APIs REST e Git.
 
-### PenhaS | Tecnologia de impacto social
+### ÀIYÉ | Empreendedorismo e desenvolvimento web
 
-Aplicativo de apoio a mulheres em situação de violência, presente em mais de 2 mil cidades brasileiras e com mais de 17 mil usuárias.
+Cofundadora de um estúdio de desenvolvimento e consultoria digital formado por mulheres negras.
 
-Minhas principais contribuições incluem:
+**Principais contribuições:**
 
-- Manutenção e evolução de aplicações em produção.
-- Migração do backend para Python/Django, contribuindo para a modernização da arquitetura.
-- Desenvolvimento de funcionalidades e melhorias de usabilidade.
-- Análise de viabilidade técnica e financeira de soluções de comunicação e notificações.
-- Elaboração de documentação técnica e manuais operacionais para ampliar a autonomia das equipes.
-- Organização de demandas e alinhamento com stakeholders técnicos e não técnicos.
+- Desenvolvimento de sites institucionais responsivos e acessíveis.
+- Consultoria tecnológica e levantamento de necessidades dos clientes.
+- Tradução de necessidades de negócio em soluções digitais.
+- Capacitação de clientes para gerenciamento autônomo de suas plataformas.
 
-**Tecnologias:** Python, Django, Flutter, Dart, PostgreSQL, Firebase, AWS e Docker.
+**Stack:** WordPress, HTML, CSS e JavaScript.
 
-[Conheça o projeto](https://github.com/institutoazmina/penhas-app)
+### Itaú Unibanco | Finanças, projetos e processos
 
-### Elas no Congresso | Tecnologia cívica, dados e inteligência artificial
+Experiência anterior à transição de carreira para desenvolvimento de software, com atuação em processos financeiros, projetos e sistemas bancários.
 
-Plataforma de monitoramento legislativo voltada aos direitos das mulheres e de pessoas LGBTQIAPN+, que utiliza dados e inteligência artificial para ampliar o acesso à informação e acompanhar a atividade legislativa.
+**Principais contribuições:**
 
-Minhas principais contribuições incluem:
+- Identificação da causa raiz de inconsistências na apuração gerencial de tarifas, contribuindo, em conjunto com a área de tecnologia, para uma **eficiência de R$ 11 milhões**.
+- Mapeamento e melhoria de processos organizacionais.
+- Homologação e implantação do escopo contábil de projetos envolvendo sistemas de transações financeiras online.
+- Elaboração de documentação, fluxogramas e definição de SLAs.
+- Atuação como ponto focal para consultas e alinhamentos entre diferentes áreas.
 
-- Migração do frontend de PHP para Astro, com a geração de aproximadamente 3.100 páginas estáticas.
-- Otimização de performance e recursos da aplicação.
-- Implementação de pipelines de CI/CD com GitHub Actions.
-- Desenvolvimento de interfaces interativas para visualização de dados legislativos.
-- Colaboração com equipes de design, backend e dados na evolução de soluções que utilizam inteligência artificial.
-
-**Tecnologias:** Astro, JavaScript, TypeScript, LESS, APIs REST e GitHub Actions.
-
-[Conheça o projeto](https://github.com/institutoazmina/elas-no-congresso)
-
-### Itaú Unibanco | Finanças, dados e processos
-
-Antes de atuar diretamente com desenvolvimento de software, trabalhei com análise de processos financeiros, projetos e sistemas bancários.
-
-Entre minhas contribuições, destaco a identificação da causa raiz de inconsistências na apuração gerencial de tarifas, cujo trabalho de análise e correção junto à área de tecnologia proporcionou uma eficiência de R$ 11 milhões.
-
-Essa experiência consolidou minha capacidade de analisar problemas complexos, compreender regras de negócio e conectar necessidades organizacionais a soluções tecnológicas.
-
-## Tecnologias
+## Tecnologias e ferramentas
 
 | Área | Tecnologias |
 | --- | --- |
 | Linguagens | JavaScript, TypeScript, Python, Java, Dart e SQL |
-| Frontend | React, Next.js, Astro, HTML e CSS |
+| Frontend | React, Next.js, Astro, HTML, CSS e LESS |
 | Backend | Django, Spring Boot, Node.js, NestJS e APIs REST |
 | Mobile | Flutter e React Native |
 | Bancos de dados | PostgreSQL, MySQL e MongoDB |
 | Infraestrutura e automação | AWS, Docker, Firebase e GitHub Actions |
-| Ferramentas | Git, GitHub, Figma e Jira |
+| Versionamento | Git e GitHub |
+| Gestão e colaboração | Jira, Trello, Figma e Scrum |
 
 ## Formação
 
-**MBA em Engenharia de Software**  
-Universidade Tecnológica Federal do Paraná (UTFPR) — Em andamento
-
-**Bacharelado em Ciências Contábeis**  
-Universidade Presbiteriana Mackenzie
-
-**Formação em Desenvolvimento Front-end**  
-{reprograma}
+- **MBA em Engenharia de Software** — UTFPR (em andamento).
+- **Bacharelado em Ciências Contábeis** — Universidade Presbiteriana Mackenzie.
+- **Desenvolvimento Front-end** — {reprograma}.
 
 ## Contato
 
-Estou aberta a novas oportunidades profissionais, conexões e projetos que unam tecnologia, negócios e inovação.
+Estou aberta a novas oportunidades profissionais, conexões e projetos que unam tecnologia, inovação e geração de valor.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talitasantosdev/)
-[![E-mail](https://img.shields.io/badge/E--mail-333333?style=for-the-badge&logo=gmail&logoColor=white)](mailto:talita.santos.tech@gmail.com)
+**Amo tecnologia, mas amo ainda mais as transformações que ela pode trazer na vida das pessoas.**
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/talitasantosdev/)
+[![E-mail](https://img.shields.io/badge/E--mail-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:talita.santos.tech@gmail.com)
 
 São Paulo, Brasil.
